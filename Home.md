@@ -23,3 +23,10 @@ An interative buyerseller unified platform to look for guesthomes, where seller 
 
 ## User HomePage Bottom
 ![User HomePage Top](https://i.ibb.co/HzvPqyN/user-home-page-2.jpg)
+
+## User HomePage Add Review
+![User HomePage Type Comment](https://i.ibb.co/mGK3h6y/userhome-comment-1.jpg)
+
+## User HomePage Added Review
+![User HomePage Typed Comment](https://i.ibb.co/82GrMN9/userhome-comment-2.jpg)
+
