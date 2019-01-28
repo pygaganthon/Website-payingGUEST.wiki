@@ -39,4 +39,16 @@ An interative buyerseller unified platform to look for guesthomes, where seller 
 ## User HomePage Image and Name changed
 ![User homepage edit image and name changed](https://i.ibb.co/JzPd5Tk/edithome-3.jpg)
 
-## 
+## Add your Home for first time
+![User add home](https://i.ibb.co/gTgVpV3/addhome-1.png)
+
+## Input details in home form
+![Add home form](https://i.ibb.co/hZ7Rr1Q/addhome-2.jpg)
+
+## Home has been added here in its unique page
+![Home added ](https://i.ibb.co/VqvHzR9/addhome-3.png)
+
+## Home added in paying guest page
+![Home added in payment guest page](https://i.ibb.co/jJ3txsD/addhome-4.png)
+
+
