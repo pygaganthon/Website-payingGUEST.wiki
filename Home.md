@@ -1,5 +1,11 @@
 # PaymentGuest Website
-_pre-alpha version 1.0_
+
+**_pre-alpha version 1.0_**
+### [https://payingguestdallas.herokuapp.com](https://payingguestdallas.herokuapp.com)
+
+***
+
+**_pre-alpha version 1.0_**
 ### [https://payingguestdallas.herokuapp.com](https://payingguestdallas.herokuapp.com)
 
 ***
