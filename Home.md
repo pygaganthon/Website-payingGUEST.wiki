@@ -3,13 +3,13 @@
 **_pre-alpha version 2.3_**
 ### [https://payingguestdallas.herokuapp.com](https://payingguestdallas.herokuapp.com)
 
-comments can be edited
-DateTime change of comment posted , guesthome posten shown
-HomePost can be deleted
-Flash messages
-Flow change
-Home posts can be viewed without signing up/in
-etc....
+* comments can be edited
+* DateTime change of comment posted , guesthome posten shown
+* HomePost can be deleted
+* Flash messages
+* Flow change
+* Home posts can be viewed without signing up/in
+ etc....
 
 ***
 
