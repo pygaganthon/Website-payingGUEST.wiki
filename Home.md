@@ -4,11 +4,10 @@
 ### [https://payingguestdallas.herokuapp.com](https://payingguestdallas.herokuapp.com)
 
 * comments can be edited
-* DateTime change of comment posted , guesthome posten shown
-* HomePost can be deleted
-* Flash messages
-* Flow change
-* Home posts can be viewed without signing up/in
+* DateTime change of review creation, guesthome creation shown
+* GuestHomePost can be deleted
+* Flash messages on error and any task completion etc..
+* Flow change : Home posts can be viewed without signing up/in etc..
  etc....
 
 ***
